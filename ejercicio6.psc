@@ -7,7 +7,7 @@ Algoritmo ejercicio6
 	mujeres <-0;
 	para i <- 1 hasta cantidad Hacer
 		escribir "ingrese su genero masculino o femenino(m/f): ";
-		leer genero
+		leer genero;
 		si genero == "m" Entonces
 			hombres <- hombres+1;
 		SiNo
